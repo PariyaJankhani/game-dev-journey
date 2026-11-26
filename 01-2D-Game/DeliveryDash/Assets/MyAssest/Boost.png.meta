@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e1c5ef7073436544f951de31a97c95b4
+guid: a674665731f798f4fa765b233ba86050
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1368519161191829812
-    second: Designer_0
+      213: -7058185932807532682
+    second: a_giant_whimsical_fantasy_gl_1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Designer_0
+      name: a_giant_whimsical_fantasy_gl_1_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 17
-        width: 1245
-        height: 1228
+        y: 0
+        width: 1210
+        height: 1239
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 43197272de4fdf210800000000000000
-      internalID: 1368519161191829812
+      spriteID: 67f095c3a494c0e90800000000000000
+      internalID: -7058185932807532682
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Designer_0: 1368519161191829812
+      a_giant_whimsical_fantasy_gl_1_0: -7058185932807532682
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
