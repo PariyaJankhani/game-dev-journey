@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 03b7afc4fc6d2154688a856c383c7a41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1978951252427909576
+    second: WoodenSignPost_0
+  - first:
+      213: -2683146281969940284
+    second: WoodenSignPost_1
+  - first:
+      213: -7462305416788853394
+    second: WoodenSignPost_2
+  - first:
+      213: 6292018166562898609
+    second: WoodenSignPost_3
+  - first:
+      213: 9116578458735962668
+    second: WoodenSignPost_4
+  - first:
+      213: 4164029716086006465
+    second: WoodenSignPost_5
+  - first:
+      213: -6643287156444195743
+    second: WoodenSignPost_6
+  - first:
+      213: -6295114605150800754
+    second: WoodenSignPost_7
+  - first:
+      213: 2537645935085998697
+    second: WoodenSignPost_8
+  - first:
+      213: 3466066597748361458
+    second: WoodenSignPost_9
+  - first:
+      213: -5166707712959107500
+    second: WoodenSignPost_10
+  - first:
+      213: 4709180283683339497
+    second: WoodenSignPost_11
+  - first:
+      213: -6554495577890357941
+    second: WoodenSignPost_12
+  - first:
+      213: -5346889253367899489
+    second: WoodenSignPost_13
+  - first:
+      213: 6238785718493143818
+    second: WoodenSignPost_14
+  - first:
+      213: 4701398509624106744
+    second: WoodenSignPost_15
+  - first:
+      213: -2952015732284936112
+    second: WoodenSignPost_16
+  - first:
+      213: -5389909402387506054
+    second: WoodenSignPost_17
+  - first:
+      213: 2959628702359757299
+    second: WoodenSignPost_18
+  - first:
+      213: -4227578615112408635
+    second: WoodenSignPost_19
+  - first:
+      213: 967980734473980718
+    second: WoodenSignPost_20
+  - first:
+      213: 6103390623667951769
+    second: WoodenSignPost_21
+  - first:
+      213: 4111257283009745227
+    second: WoodenSignPost_22
+  - first:
+      213: -599100846178673133
+    second: WoodenSignPost_23
+  - first:
+      213: 2451721631958324869
+    second: WoodenSignPost_24
+  - first:
+      213: -3491626322975701583
+    second: WoodenSignPost_25
+  - first:
+      213: 6965465270849902203
+    second: WoodenSignPost_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WoodenSignPost_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 417
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8365833225a5984e0800000000000000
+      internalID: -1978951252427909576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c885c62cac83cad0800000000000000
+      internalID: -2683146281969940284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 469
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6db3daa2c0907890800000000000000
+      internalID: -7462305416788853394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 351
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2494a9f2db15750800000000000000
+      internalID: 6292018166562898609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a6fe77ec7948e70800000000000000
+      internalID: 9116578458735962668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c22a7df6fa99c930800000000000000
+      internalID: 4164029716086006465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_6
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 227
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1649a33678d4ec3a0800000000000000
+      internalID: -6643287156444195743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_7
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 399
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84fc9b9e9243a8a0800000000000000
+      internalID: -6295114605150800754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 124
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962d38e6887873320800000000000000
+      internalID: 2537645935085998697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_9
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 293
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f843a6e431f91030800000000000000
+      internalID: 3466066597748361458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_10
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 303
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e2dce95ba2c48b0800000000000000
+      internalID: -5166707712959107500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_11
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 293
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecf738848e5a5140800000000000000
+      internalID: 4709180283683339497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_12
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 523
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4df9f5cff0c905a0800000000000000
+      internalID: -6554495577890357941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_13
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 399
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a17a79d880cc5b0800000000000000
+      internalID: -5346889253367899489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_14
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 559
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0360947e8e949650800000000000000
+      internalID: 6238785718493143818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_15
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 175
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe12b11909be3140800000000000000
+      internalID: 4701398509624106744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_16
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 186
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050bac9f4555807d0800000000000000
+      internalID: -2952015732284936112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_17
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 0
+        width: 612
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c972b94f13335b0800000000000000
+      internalID: -5389909402387506054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_18
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1243fbf96b21920800000000000000
+      internalID: 2959628702359757299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_19
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 31
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1ef22f5af9455c0800000000000000
+      internalID: -4227578615112408635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_20
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 455
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b4eb37955fe6d00800000000000000
+      internalID: 967980734473980718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_21
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 0
+        width: 329
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9989d216f6993b450800000000000000
+      internalID: 6103390623667951769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_22
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 119
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41980e67be1e0930800000000000000
+      internalID: 4111257283009745227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_23
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 231
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e52ee54f09fa7f0800000000000000
+      internalID: -599100846178673133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_24
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 127
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5865401a5d3460220800000000000000
+      internalID: 2451721631958324869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_25
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b541a2db504b8fc0800000000000000
+      internalID: -3491626322975701583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSignPost_26
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 349
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76145c52cd4aa060800000000000000
+      internalID: 6965465270849902203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WoodenSignPost_0: -1978951252427909576
+      WoodenSignPost_1: -2683146281969940284
+      WoodenSignPost_10: -5166707712959107500
+      WoodenSignPost_11: 4709180283683339497
+      WoodenSignPost_12: -6554495577890357941
+      WoodenSignPost_13: -5346889253367899489
+      WoodenSignPost_14: 6238785718493143818
+      WoodenSignPost_15: 4701398509624106744
+      WoodenSignPost_16: -2952015732284936112
+      WoodenSignPost_17: -5389909402387506054
+      WoodenSignPost_18: 2959628702359757299
+      WoodenSignPost_19: -4227578615112408635
+      WoodenSignPost_2: -7462305416788853394
+      WoodenSignPost_20: 967980734473980718
+      WoodenSignPost_21: 6103390623667951769
+      WoodenSignPost_22: 4111257283009745227
+      WoodenSignPost_23: -599100846178673133
+      WoodenSignPost_24: 2451721631958324869
+      WoodenSignPost_25: -3491626322975701583
+      WoodenSignPost_26: 6965465270849902203
+      WoodenSignPost_3: 6292018166562898609
+      WoodenSignPost_4: 9116578458735962668
+      WoodenSignPost_5: 4164029716086006465
+      WoodenSignPost_6: -6643287156444195743
+      WoodenSignPost_7: -6295114605150800754
+      WoodenSignPost_8: 2537645935085998697
+      WoodenSignPost_9: 3466066597748361458
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

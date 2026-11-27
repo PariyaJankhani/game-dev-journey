@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 63b00b596f21d4141b8321e1d05c0e9c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1505436654387417526
+    second: GlowingLanternPost_0
+  - first:
+      213: -7494847231462120644
+    second: GlowingLanternPost_1
+  - first:
+      213: 5893416448967768572
+    second: GlowingLanternPost_2
+  - first:
+      213: -8115750463463072158
+    second: GlowingLanternPost_3
+  - first:
+      213: -946716927321702105
+    second: GlowingLanternPost_4
+  - first:
+      213: 9146249451190441221
+    second: GlowingLanternPost_5
+  - first:
+      213: -7241500525861130415
+    second: GlowingLanternPost_6
+  - first:
+      213: -8431990180195397914
+    second: GlowingLanternPost_7
+  - first:
+      213: 7881420849339712191
+    second: GlowingLanternPost_8
+  - first:
+      213: 1128765178824061786
+    second: GlowingLanternPost_9
+  - first:
+      213: -9067395211386107902
+    second: GlowingLanternPost_10
+  - first:
+      213: -226706537519331112
+    second: GlowingLanternPost_11
+  - first:
+      213: 7334870063268274782
+    second: GlowingLanternPost_12
+  - first:
+      213: 7000335087035009204
+    second: GlowingLanternPost_13
+  - first:
+      213: 1476124605098476616
+    second: GlowingLanternPost_14
+  - first:
+      213: -6590904544076185247
+    second: GlowingLanternPost_15
+  - first:
+      213: -6958599060444620386
+    second: GlowingLanternPost_16
+  - first:
+      213: 4405809274535495555
+    second: GlowingLanternPost_17
+  - first:
+      213: -1292320864171592827
+    second: GlowingLanternPost_18
+  - first:
+      213: 1232572672602694439
+    second: GlowingLanternPost_19
+  - first:
+      213: 4543996275476862375
+    second: GlowingLanternPost_20
+  - first:
+      213: -5849842461796287130
+    second: GlowingLanternPost_21
+  - first:
+      213: 1566949312707496198
+    second: GlowingLanternPost_22
+  - first:
+      213: -5217375465400405032
+    second: GlowingLanternPost_23
+  - first:
+      213: -5710901771120337032
+    second: GlowingLanternPost_24
+  - first:
+      213: -5850831925248909325
+    second: GlowingLanternPost_25
+  - first:
+      213: -7185368354777391113
+    second: GlowingLanternPost_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GlowingLanternPost_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 239
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ea267c65d9b1be0800000000000000
+      internalID: -1505436654387417526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 1132
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3361e20724fcf790800000000000000
+      internalID: -7494847231462120644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_2
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 559
+        width: 215
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9fa22290f99c150800000000000000
+      internalID: 5893416448967768572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_3
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 671
+        width: 141
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e529bd3ff0f5f80800000000000000
+      internalID: -8115750463463072158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_4
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 633
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721042478f59cd2f0800000000000000
+      internalID: -946716927321702105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_5
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 567
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505515dba610eee70800000000000000
+      internalID: 9146249451190441221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 559
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f2e3b83a5018b90800000000000000
+      internalID: -7241500525861130415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 532
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee0fdf0b9d8bfa80800000000000000
+      internalID: -8431990180195397914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb24042418e606d60800000000000000
+      internalID: 7881420849339712191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_9
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 447
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5373ae13fd2aaf00800000000000000
+      internalID: 1128765178824061786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_10
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 512
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208c04ba8142a2280800000000000000
+      internalID: -9067395211386107902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_11
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 511
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8c6e2fa939adcf0800000000000000
+      internalID: -226706537519331112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_12
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 406
+        width: 161
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52a0c2f571bac560800000000000000
+      internalID: 7334870063268274782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_13
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 448
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8cc6b1caf262160800000000000000
+      internalID: 7000335087035009204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_14
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 293
+        width: 107
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844cb1be18f3c7410800000000000000
+      internalID: 1476124605098476616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 343
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161c4ddbc376884a0800000000000000
+      internalID: -6590904544076185247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 278
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99d4d3d5071e6f90800000000000000
+      internalID: -6958599060444620386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_17
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 300
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3874fc43134942d30800000000000000
+      internalID: 4405809274535495555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_18
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 240
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583f9336501c01ee0800000000000000
+      internalID: -1292320864171592827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 186
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7236656b05afa1110800000000000000
+      internalID: 1232572672602694439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_20
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 183
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a51f7499848f0f30800000000000000
+      internalID: 4543996275476862375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_21
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 180
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66db2a8564f21dea0800000000000000
+      internalID: -5849842461796287130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_22
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 175
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60909fc091ceeb510800000000000000
+      internalID: 1566949312707496198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_23
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 134
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d378f438a82897b0800000000000000
+      internalID: -5217375465400405032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_24
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 131
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f1939c81dceb0b0800000000000000
+      internalID: -5710901771120337032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_25
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 127
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff160fec5badcea0800000000000000
+      internalID: -5850831925248909325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingLanternPost_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff19211d81784c90800000000000000
+      internalID: -7185368354777391113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GlowingLanternPost_0: -1505436654387417526
+      GlowingLanternPost_1: -7494847231462120644
+      GlowingLanternPost_10: -9067395211386107902
+      GlowingLanternPost_11: -226706537519331112
+      GlowingLanternPost_12: 7334870063268274782
+      GlowingLanternPost_13: 7000335087035009204
+      GlowingLanternPost_14: 1476124605098476616
+      GlowingLanternPost_15: -6590904544076185247
+      GlowingLanternPost_16: -6958599060444620386
+      GlowingLanternPost_17: 4405809274535495555
+      GlowingLanternPost_18: -1292320864171592827
+      GlowingLanternPost_19: 1232572672602694439
+      GlowingLanternPost_2: 5893416448967768572
+      GlowingLanternPost_20: 4543996275476862375
+      GlowingLanternPost_21: -5849842461796287130
+      GlowingLanternPost_22: 1566949312707496198
+      GlowingLanternPost_23: -5217375465400405032
+      GlowingLanternPost_24: -5710901771120337032
+      GlowingLanternPost_25: -5850831925248909325
+      GlowingLanternPost_26: -7185368354777391113
+      GlowingLanternPost_3: -8115750463463072158
+      GlowingLanternPost_4: -946716927321702105
+      GlowingLanternPost_5: 9146249451190441221
+      GlowingLanternPost_6: -7241500525861130415
+      GlowingLanternPost_7: -8431990180195397914
+      GlowingLanternPost_8: 7881420849339712191
+      GlowingLanternPost_9: 1128765178824061786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

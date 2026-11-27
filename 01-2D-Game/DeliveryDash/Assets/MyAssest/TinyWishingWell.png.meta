@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: a0af4d64ab71a0149aa807e78110207e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7160474750196499688
+    second: TinyWishingWell_0
+  - first:
+      213: 5428593434909326677
+    second: TinyWishingWell_1
+  - first:
+      213: -1349093364676150416
+    second: TinyWishingWell_2
+  - first:
+      213: 7067811743807525876
+    second: TinyWishingWell_3
+  - first:
+      213: -997133245505180719
+    second: TinyWishingWell_4
+  - first:
+      213: 3489105038550261054
+    second: TinyWishingWell_5
+  - first:
+      213: -1929178531132190188
+    second: TinyWishingWell_6
+  - first:
+      213: 3004040134827779026
+    second: TinyWishingWell_7
+  - first:
+      213: 7574681357997472092
+    second: TinyWishingWell_8
+  - first:
+      213: 406755273545781662
+    second: TinyWishingWell_9
+  - first:
+      213: 8473013222553604453
+    second: TinyWishingWell_10
+  - first:
+      213: 1500384795360248705
+    second: TinyWishingWell_11
+  - first:
+      213: -7317630770464648275
+    second: TinyWishingWell_12
+  - first:
+      213: -1542558087113781520
+    second: TinyWishingWell_13
+  - first:
+      213: 1799781435482753619
+    second: TinyWishingWell_14
+  - first:
+      213: -2618794696468298564
+    second: TinyWishingWell_15
+  - first:
+      213: -6811476674821304368
+    second: TinyWishingWell_16
+  - first:
+      213: -8837863158741784416
+    second: TinyWishingWell_17
+  - first:
+      213: -5273885875316630130
+    second: TinyWishingWell_18
+  - first:
+      213: -1643660552774123051
+    second: TinyWishingWell_19
+  - first:
+      213: 3116299612590251671
+    second: TinyWishingWell_20
+  - first:
+      213: -3794816250210532938
+    second: TinyWishingWell_21
+  - first:
+      213: -3105290959908008502
+    second: TinyWishingWell_22
+  - first:
+      213: 858380053146815769
+    second: TinyWishingWell_23
+  - first:
+      213: -4604847170995010950
+    second: TinyWishingWell_24
+  - first:
+      213: -8164077772906491828
+    second: TinyWishingWell_25
+  - first:
+      213: 3526900167637605607
+    second: TinyWishingWell_26
+  - first:
+      213: -7506695358693931828
+    second: TinyWishingWell_27
+  - first:
+      213: 7349687315225239635
+    second: TinyWishingWell_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TinyWishingWell_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 251
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b326b0722e0ac90800000000000000
+      internalID: -7160474750196499688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_1
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 0
+        width: 810
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55db9c597fc365b40800000000000000
+      internalID: 5428593434909326677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_2
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 0
+        width: 308
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b34ad8bbe074de0800000000000000
+      internalID: -1349093364676150416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_3
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 669
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f35bf88559e51260800000000000000
+      internalID: 7067811743807525876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 595
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db6ee3a8987922f0800000000000000
+      internalID: -997133245505180719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_5
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 516
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d50d6eb8acb6030800000000000000
+      internalID: 3489105038550261054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 468
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4125e8fd85e2a35e0800000000000000
+      internalID: -1929178531132190188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_7
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 455
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d32d67269e70b920800000000000000
+      internalID: 3004040134827779026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_8
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 415
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59763e009cae1960800000000000000
+      internalID: 7574681357997472092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_9
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 405
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91963624c515a500800000000000000
+      internalID: 406755273545781662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_10
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 351
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561de7b42a0369570800000000000000
+      internalID: 8473013222553604453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_11
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 351
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18348d1a50072d410800000000000000
+      internalID: 1500384795360248705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 282
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da39cf0b59d827a90800000000000000
+      internalID: -7317630770464648275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_13
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 234
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe4d24b79bb79ae0800000000000000
+      internalID: -1542558087113781520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_14
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 239
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35aca4f0eab1af810800000000000000
+      internalID: 1799781435482753619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb48459391c28abd0800000000000000
+      internalID: -2618794696468298564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_16
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 226
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfca619d06c871a0800000000000000
+      internalID: -6811476674821304368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 189
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a82fa9384a995580800000000000000
+      internalID: -8837863158741784416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_18
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 186
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d5dc71db46fc6b0800000000000000
+      internalID: -5273885875316630130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_19
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 183
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1839c8f6b8039e0800000000000000
+      internalID: -1643660552774123051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_20
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 127
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e112e9cf15f3b20800000000000000
+      internalID: 3116299612590251671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_21
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 127
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1425ae9ba165bc0800000000000000
+      internalID: -3794816250210532938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_22
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 122
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd8372135ac7e4d0800000000000000
+      internalID: -3105290959908008502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_23
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 127
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dc8164c1499eb00800000000000000
+      internalID: 858380053146815769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_24
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 134
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7241ef35eb4810c0800000000000000
+      internalID: -4604847170995010950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_25
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c401f3b458e53be80800000000000000
+      internalID: -8164077772906491828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec1e42240112f030800000000000000
+      internalID: 3526900167637605607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_27
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 79
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc489fbe75cd2d790800000000000000
+      internalID: -7506695358693931828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinyWishingWell_28
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 79
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350e1324ca55ff560800000000000000
+      internalID: 7349687315225239635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TinyWishingWell_0: -7160474750196499688
+      TinyWishingWell_1: 5428593434909326677
+      TinyWishingWell_10: 8473013222553604453
+      TinyWishingWell_11: 1500384795360248705
+      TinyWishingWell_12: -7317630770464648275
+      TinyWishingWell_13: -1542558087113781520
+      TinyWishingWell_14: 1799781435482753619
+      TinyWishingWell_15: -2618794696468298564
+      TinyWishingWell_16: -6811476674821304368
+      TinyWishingWell_17: -8837863158741784416
+      TinyWishingWell_18: -5273885875316630130
+      TinyWishingWell_19: -1643660552774123051
+      TinyWishingWell_2: -1349093364676150416
+      TinyWishingWell_20: 3116299612590251671
+      TinyWishingWell_21: -3794816250210532938
+      TinyWishingWell_22: -3105290959908008502
+      TinyWishingWell_23: 858380053146815769
+      TinyWishingWell_24: -4604847170995010950
+      TinyWishingWell_25: -8164077772906491828
+      TinyWishingWell_26: 3526900167637605607
+      TinyWishingWell_27: -7506695358693931828
+      TinyWishingWell_28: 7349687315225239635
+      TinyWishingWell_3: 7067811743807525876
+      TinyWishingWell_4: -997133245505180719
+      TinyWishingWell_5: 3489105038550261054
+      TinyWishingWell_6: -1929178531132190188
+      TinyWishingWell_7: 3004040134827779026
+      TinyWishingWell_8: 7574681357997472092
+      TinyWishingWell_9: 406755273545781662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
