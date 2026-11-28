@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -5,6 +6,24 @@ public class NewMonoBehaviourScript : MonoBehaviour
 {
     [SerializeField] float speed = 0.1f;
     [SerializeField] float rotate = 2f;
+    [SerializeField] float boostSpeed = 10f;
+    [SerializeField] float regularSpeed = 5f;
+
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Boost"))
+        {
+            speed = boostSpeed;
+            Destroy(collision.gameObject);
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        speed = regularSpeed;
+
+    }
 
     void Update()
     {
@@ -35,8 +54,9 @@ public class NewMonoBehaviourScript : MonoBehaviour
         }
 
         float steerSpeed = arrow * rotate * Time.deltaTime,
-            moveAmount = move * speed * Time.deltaTime;
 
+            
+            moveAmount = move * speed * Time.deltaTime;
         transform.Rotate(0, 0, steerSpeed);
         transform.Translate(0, moveAmount, 0);
 

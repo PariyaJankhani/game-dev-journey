@@ -7,6 +7,8 @@ TagManager:
   - Drop
   - Stone
   - Flower
+  - Boost
+  - EnviromentCollision
   layers:
   - Default
   - TransparentFX
