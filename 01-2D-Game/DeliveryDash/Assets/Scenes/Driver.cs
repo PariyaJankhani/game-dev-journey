@@ -1,6 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
@@ -8,13 +9,21 @@ public class NewMonoBehaviourScript : MonoBehaviour
     [SerializeField] float rotate = 2f;
     [SerializeField] float boostSpeed = 10f;
     [SerializeField] float regularSpeed = 5f;
+    [SerializeField] TMP_Text boostText;
 
+
+
+    private void Start()
+    {
+        boostText.gameObject.SetActive(false);
+    }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Boost"))
         {
             speed = boostSpeed;
+            boostText.gameObject.SetActive(true);
             Destroy(collision.gameObject);
         }
     }
@@ -22,6 +31,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         speed = regularSpeed;
+        boostText.gameObject.SetActive(false);
 
     }
 
@@ -37,7 +47,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (Keyboard.current.aKey.isPressed)
         {
             arrow = -1f;
-
+           
 
         }
         if (Keyboard.current.sKey.isPressed)
@@ -53,33 +63,13 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
         }
 
+        
         float steerSpeed = arrow * rotate * Time.deltaTime,
-
-            
             moveAmount = move * speed * Time.deltaTime;
         transform.Rotate(0, 0, steerSpeed);
         transform.Translate(0, moveAmount, 0);
 
 
-        //float moveX = 0f;
-        //float moveY = 0f;
-
-        //if (Keyboard.current.wKey.isPressed) moveY = 1f;
-        //if (Keyboard.current.sKey.isPressed) moveY = -1f;
-        //if (Keyboard.current.aKey.isPressed) moveX = -1f;
-        //if (Keyboard.current.dKey.isPressed) moveX = 1f;
-
-        //Vector2 direction = new Vector2(moveX, moveY).normalized;
-
-        //if (direction != Vector2.zero)
-        //{
-
-        //    transform.Translate(direction * speed * Time.deltaTime, Space.World);
-
-
-        //    float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-        //    transform.rotation = Quaternion.Euler(0, 0, angle + 90f);
-        //}
 
 
     }
