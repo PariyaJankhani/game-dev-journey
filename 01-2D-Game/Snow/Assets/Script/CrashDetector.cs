@@ -3,7 +3,8 @@ using UnityEngine.SceneManagement;
 
 public class CrashDetector : MonoBehaviour
 {
- 
+    [SerializeField] ParticleSystem playerParticle; 
+    
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -11,9 +12,17 @@ public class CrashDetector : MonoBehaviour
 
         if (collision.gameObject.layer == layerIndex)
         {
-            SceneManager.LoadScene(0);
-
+            playerParticle.Play();
+            Invoke("ReloadScene", 1f);
         }
 
     }
+
+    void ReloadScene()
+    {
+        SceneManager.LoadScene(0);
+
+    }
+
+
 }
